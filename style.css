@@ -1,0 +1,967 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial;
+    border: border-box;
+}
+
+.navbar {
+    height: 60px;
+    width: 100%;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}  
+
+
+.nav-logo {
+    height: 50px;
+    width: 100px;
+    
+    
+}
+.logo {
+    /* background-image: url("amazon.in.png"); */
+    background-image: url(amazon-logo.webp);
+    background-size: cover; 
+    height: 50px;
+    width: 100px;
+
+
+    
+}
+
+.border {
+    border: 2px solid transparent;
+}
+
+.border:hover {
+    border: 2px solid white;
+}
+
+/** box2 **/
+.add-first {
+    color: #cccccc;
+    font-size: 13px;
+    margin-left: 25px;
+   
+}
+
+.add-second {
+    color: white;
+    font-size: 18px;
+    margin-left: 1px;
+
+
+}
+
+.add-icon {
+    display: flex;
+    align-items: center;
+    font-size: 1.2rem;
+}
+
+
+/** box3 **/
+ .nav-search {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: pink;
+    width: 620px;
+    height: 40px;
+    border-radius: 5px;
+} 
+
+.search-select {
+    width: 50px;
+    font-size: 14px;
+    text-align: center;
+    background-color: #E6E6E6;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    border: none 
+}
+
+ .search-input {
+    width: 100%;
+    /* height: 40px; */
+    font-size: 1rem;
+    /* padding: 0PX 0PX 0PX 6PX; */
+    border:none;
+} 
+
+.search-icon {
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    background-color: orange;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    color: #0f1111;
+}
+  
+
+.nav-search:hover {
+    border: 2px solid orange;
+}
+
+/** box4 **/
+span {
+    color: #ffffff;
+    font-size: 12px;
+}
+
+.signin-second {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+/** box6 **/
+.nav-cart i {
+    color: white;
+    font-size: 30px;   
+}
+
+.nav-cart {
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+
+}
+
+/** panel **/
+.panel {
+    height: 40px;
+    width: 100%;
+    background-color: #222f3d;
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.panel-ops p {
+    display: inline;
+    margin-left: 15px;
+    
+}
+
+.panel-ops {
+    width: 70%;
+    font-size: 14px;
+
+}
+
+.panel-deals {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+/** hero section **/
+.hero-section {
+    background-image: url(hero2-image.jpg);
+    background-size: cover;
+    height: 380px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.hero-msg {
+    background-color: white;
+    color: black;
+    height: 40px;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    /* position: relative;
+    bottom: 25px; */
+    margin-bottom: 25px;
+
+}
+
+.hero-msg a {
+    color: #007185;
+}
+
+/** shop section **/
+
+.shop-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #cccccc;
+}
+.box {
+     border: 2px solid black; 
+    height: 420px;
+    width: 23%;
+    background-color: white;
+    margin-top: 10px;
+
+}
+
+.box-content1 {
+    margin-left: 15px;
+    margin-right: 15px;
+
+}
+
+.box-image1 {
+    background-image: url("box1.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 300px;
+    padding: 20px 0px 15px;
+    
+}
+
+.box-content1 p {
+    color: #005b85;
+    font-size: 15px;
+}
+
+.box-content1 h2 {
+    font-size: 21px;
+    margin-top: 10px;
+}
+
+
+.box-content2 {
+    margin-left: 10px;
+    margin-right: 10px;
+
+}
+
+.box-content2 p {
+      color: #005b85;
+    font-size: 15px;
+}
+
+.box-content2 h2 {
+    font-size: 21px;
+    margin-top: 10px;
+}
+
+
+.box-nav1 {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.box-image2a {
+    background-image: url("box2a.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+    
+    
+}
+
+.box-image2b {
+    background-image: url("box2.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+
+}
+
+.box-nav2 {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+.box-image2c {
+    background-image: url("box2c.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+    
+    
+}
+
+.box-image2d {
+    background-image: url("box2d.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height:90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+    
+    
+}
+
+
+.box-content3 {
+    margin-left: 10px;
+    margin-right: 15px;
+
+
+}
+
+.box-content3 p {
+      color: #005b85;
+    font-size: 15px;
+}
+
+.box-content3 h2 {
+    font-size: 21px;
+    margin-top: 10px;
+}
+
+
+.box-image3a {
+    background-image: url("box3a.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+    
+    
+}
+
+.box-image3b {
+    background-image: url("box3b.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+
+}
+
+
+.box-image3c {
+    background-image: url("box3c.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+    
+    
+}
+
+.box-image3d {
+    background-image: url("box3d.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+    
+    
+}
+
+.box-content4 {
+    margin-left: 10px;
+    margin-right: 10px;
+
+
+}
+
+.box-content4 p {
+      color: #005b85;
+    font-size: 15px;
+}
+
+.box-content4 h2 {
+    font-size: 21px;
+    margin-top: 10px;
+}
+
+
+.box-image4a {
+    background-image: url("box4a.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+    
+    
+}
+
+.box-image4b {
+    background-image: url("box4b.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+
+}
+
+
+.box-image4c {
+    background-image: url("box4c.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+    
+    
+}
+
+.box-image4d {
+    background-image: url("box4d.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+    
+    
+}
+
+
+  .shop-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #cccccc;
+}
+.box {
+     border: 2px solid black; 
+    height: 420px;
+    width: 23%;
+    background-color: white;
+    margin-top: 10px; 
+
+}
+
+.box-content6 {
+    margin-left: 15px;
+    margin-right: 15px;
+
+}
+
+.box-nav1 {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.box-image6a {
+    background-image: url("box6a.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+    
+    
+}
+
+.box-image6b {
+    background-image: url("box6b.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+
+}
+
+.box-nav2 {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+.box-image6c {
+    background-image: url("box6c.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+    
+    
+}
+
+.box-image6d {
+    background-image: url("box6d.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height:90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+    
+    
+}
+
+
+
+.box-content6 p {
+    color: #005b85;
+    font-size: 15px;
+}
+
+.box-content6 h2 {
+    font-size: 21px;
+    margin-top: 10px;
+}
+
+
+.box-content7 {
+    margin-left: 15px;
+    margin-right: 15px;
+
+}
+
+.box-content7 p {
+      color: #005b85;
+    font-size: 15px;
+}
+
+.box-content7 h2 {
+    font-size: 21px;
+    margin-top: 10px;
+}
+
+
+.box-nav1 {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.box-image7a {
+    background-image: url("box7a.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+    
+    
+}
+
+.box-image7b {
+    background-image: url("box7b.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+
+}
+
+.box-nav2 {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+.box-image7c {
+    background-image: url("box7c.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+    
+    
+}
+
+.box-image7d {
+    background-image: url("box7d.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height:90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+    
+    
+}
+
+
+.box-content8 {
+    margin-left: 15px;
+    margin-right: 15px;
+
+
+}
+
+.box-content8 p {
+      color: #005b85;
+    font-size: 15px;
+}
+
+.box-content8 h2 {
+    font-size: 21px;
+    margin-top: 10px;
+}
+
+.box-nav1 {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.box-image8a {
+    background-image: url("box8a.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+    
+    
+}
+
+.box-image8b {
+    background-image: url("box8b.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+
+}
+
+
+.box-nav2 {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.box-image8c {
+    background-image: url("box8c.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+    
+    
+}
+
+.box-image8d {
+    background-image: url("box8d.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+    
+    
+}
+
+.box-content9 {
+    margin-left: 15px;
+    margin-right: 15px;
+
+
+}
+
+.box-content9 p {
+      color: #005b85;
+    font-size: 15px;
+}
+
+.box-content9 h2 {
+    font-size: 21px;
+    margin-top: 10px;
+}
+
+.box-nav1 {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.box-image9a {
+    background-image: url("box9a.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+    
+    
+}
+
+.box-image9b {
+    background-image: url("box9b.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+
+}
+
+.box-nav2 {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.box-image9c {
+    background-image: url("box9c.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+    
+    
+}
+
+.box-image9d {
+    background-image: url("box9d.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 90px;
+    width: 155px;
+    padding: 20px 0px 15px;
+    
+    
+}
+
+
+ .shop-section0 {
+    display:flex;
+    background-color: #cccccc;
+    justify-content: space-evenly;
+} 
+.box0 {
+     border: 2px solid black; 
+    height: 282px;
+    width: 1465px;
+    background-color: white;
+    margin-top: 10px;
+    /* padding: 10px 20px; */
+
+}
+
+
+.box-image5a {
+    background-image: url("box5a.jpg");
+    background-size: cover;
+    /* margin-top: 15px;
+    margin-bottom: 15px; */
+    height: 200px;
+    width: 160px;
+    /* padding: 20px 0px 15px; */
+    
+    
+}
+
+.box-image5b {
+    background-image: url("box5b.jpg");
+    background-size: cover;
+    /* margin-top: 15px;
+    margin-bottom: 15px; */
+    height: 200px;
+    width: 60px; 
+    /* padding: 20px 0px 15px; */
+    
+    
+}
+
+.box-image5c {
+    background-image: url("box5c.jpg");
+    background-size: cover;
+    /* margin-top: 15px;
+    margin-bottom: 15px; */
+    height: 200px;
+    width: 160px;
+    /* padding: 20px 0px 15px; */
+    
+    
+}
+
+.box-image5d {
+    background-image: url("box5d.jpg");
+    background-size: cover;
+    /* margin-top: 15px;
+    margin-bottom: 15px; */
+    height: 150px;
+    width: 290px;
+    /* padding: 20px 0px 15px; */
+    
+    
+}
+
+.box-image5e {
+    background-image: url("box5e.jpg");
+    background-size: cover;
+    /* margin-top: 15px;
+    margin-bottom: 15px; */
+    height: 210px;
+    width: 240px;
+    /* padding: 20px 0px 15px; */
+    
+    
+}
+
+.box-image5f {
+    background-image: url("box5f.jpg");
+    background-size: cover;
+    /* margin-top: 15px;
+    margin-bottom: 15px; */
+    height: 200px;
+    width: 236px;
+    /* padding: 20px 0px 15px; */
+    
+}
+
+.box-image5g {
+    background-image: url("box5g.jpg");
+    background-size: cover;
+    /* margin-top: 15px;
+    margin-bottom: 15px; */
+    height: 200px;
+    width: 200px;
+    /* padding: 20px 0px 15px; */
+    
+    
+}
+
+ .box-content5 {
+    margin-left: 10px;
+    margin-right: 10px; 
+    justify-content: space-evenly;
+
+}
+
+   
+.box-nav0 {
+     margin-left: 10px;
+    margin-right: 10px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+
+.box-content5 h2 {
+    font-size: 21px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/** footer **/
+
+footer {
+    margin-top: 15px;
+
+}
+
+.foot-panel1 {
+    background-color: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+
+}
+
+.foot-panel2 {
+    background-color: #222f3d;
+    color: white;
+    height: 500px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+ul {
+    margin-top: 20px;
+}
+
+ul p {
+    font-size: large;
+}
+
+ul a {
+    display: block;
+    font-size: 0.8.2rem;
+    margin-top: 10px;
+    color: #dddddd;
+}
+
+.foot-panel3 {
+    background-color: #222f3d;
+    color: white;
+    border-top: 0.5px solid white;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+}
+
+.logo1 {
+     background-image: url(amazon-logo.webp);
+    background-size: cover; 
+    height: 50px;
+    /* width: 100%; */
+    width: 100px;
+    margin: 10px;
+   
+}
+
+.foot-panel4 {
+    background-color: #0f1111;
+    color: white;
+    height: 100px;
+    font-size: 0.7rem;
+    text-align: center;
+    
+}
+.pages {
+
+    padding-top: 25px;
+
+}
+
+.copyright {
+
+    padding-top: 5px;
+
+}
